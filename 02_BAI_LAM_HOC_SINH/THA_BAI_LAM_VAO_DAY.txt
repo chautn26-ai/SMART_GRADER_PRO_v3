@@ -1,0 +1,7 @@
+THƯ MỤC NÀY DÀNH CHO BÀI LÀM CỦA HỌC SINH.
+
+Dạng 1: Mỗi học sinh có một file HTML riêng đặt trực tiếp trong thư mục này.
+Dạng 2: Mỗi học sinh có một thư mục riêng, chứa HTML/CSS/JS/hình ảnh.
+
+Nếu một thư mục có nhiều file HTML mà không có index.html hoặc de1_*.html rõ ràng, Agent sẽ yêu cầu giáo viên chọn file chính.
+Không cần đổi tên file gốc nếu đã có alias tương ứng trong danh sách lớp CSV.

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+04_KET_QUA/batches/
+05_LOGS/audit.jsonl
+*.tmp

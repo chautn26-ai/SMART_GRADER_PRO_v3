@@ -1,0 +1,128 @@
+{
+  "rubric_id": "K12_L3_TH_2026_2027_V1",
+  "version": "1.0.0-draft",
+  "title": "Đề KTTX thực hành lần 3 - Tin học 12 - Học kì I năm học 2026-2027",
+  "source_exam": "01_HUONG_DAN_CHAM/K12_L3_TH_De_1.docx",
+  "source_marking_guide": "01_HUONG_DAN_CHAM/Huong_dan_cham_K12_L3.docx",
+  "subject": "Tin học",
+  "grade": 12,
+  "school_year": "2026-2027",
+  "duration_minutes": 20,
+  "total_points": 10.0,
+  "source_integrity": {
+    "exam_pages": 2,
+    "marking_guide_pages": 1,
+    "exam_criteria_points": {"Q1": 2.0, "Q2": 4.0, "Q3": 4.0},
+    "marking_guide_points": {"Q1": 2.0, "Q2_technique": 3.0, "Q2_content": 1.0, "Q3_structure": 1.0, "Q3_content": 1.0, "Q3_merge": 2.0},
+    "original_total_verified": 10.0
+  },
+  "approval": {
+    "status": "PENDING_TEACHER_APPROVAL",
+    "approved_by": null,
+    "approved_at": null,
+    "decisions": {},
+    "notes": [
+      "Chưa phê duyệt để chấm chính thức.",
+      "Đề yêu cầu rowspan; hướng dẫn chấm ghi rowspan và colspan. Không được tự đặt yêu cầu colspan khi đề và mẫu không nêu vị trí gộp cột.",
+      "Tên de1_hoten.html có khả năng là mẫu tên file, trong đó hoten là placeholder.",
+      "Đề gọi chung danh sách HTML; hình dự kiến dùng dấu đầu dòng nên ul là cách hiểu hợp lý nhưng vẫn cần xác nhận chính sách chấp nhận ol.",
+      "Hướng dẫn chấm không quy định cách chia điểm thành phần trong mỗi tiêu chí lớn. Agent được đề xuất điểm và giải trình, nhưng phải gắn cờ cần duyệt cho quyết định phân điểm chưa được quy định."
+    ]
+  },
+  "approval_options": {
+    "filename_policy": ["pattern_de1_name", "any_html", "literal_de1_hoten"],
+    "list_type_policy": ["ul_only", "ul_or_ol", "ol_only"],
+    "list_content_policy": ["proportional_by_items", "all_or_nothing"],
+    "table_merge_policy": ["rowspan_only", "rowspan_and_colspan", "manual_review"],
+    "q1_scoring_policy": ["holistic_teacher_review", "ai_proposal_with_teacher_review"],
+    "q3_content_policy": ["proportional_by_cells", "all_or_nothing"]
+  },
+  "criteria": [
+    {
+      "id": "Q1_PAGE",
+      "question": "Câu 1 - Tạo trang HTML hoàn chỉnh",
+      "points": 2.0,
+      "source_text": "Tạo trang HTML hoàn chỉnh với tên de1_hoten.html; chứa toàn bộ nội dung từ Câu 1 và Câu 2; có <title>Bài kiểm tra thực hành – Đề 1</title>; trình bày rõ ràng, dễ quan sát. Hướng dẫn chấm: Đúng cấu trúc trang web, lưu đúng yêu cầu đề bài - 2 điểm.",
+      "assessment_dimensions": [
+        "Tên file có phù hợp quy ước đã được giáo viên phê duyệt hay không.",
+        "Có cấu trúc tài liệu HTML hợp lệ: html, head, body; nội dung chính trong body.",
+        "Thẻ title đúng nội dung yêu cầu.",
+        "Nội dung Câu 1 và Câu 2 nằm trong cùng sản phẩm HTML theo yêu cầu.",
+        "Bố cục rõ ràng, dễ quan sát; phải có preview hoặc xác nhận trực quan của giáo viên mới được kết luận chắc chắn."
+      ],
+      "evidence_requirements": ["Tên file", "Vị trí/thẻ HTML hoặc trích đoạn mã", "Kết quả preview nếu nhận xét về trình bày"],
+      "source_status": "DIRECT_CRITERION_WITH_UNSPECIFIED_INTERNAL_ALLOCATION"
+    },
+    {
+      "id": "Q2_LIST_TECHNIQUE",
+      "question": "Câu 2 - Kỹ thuật tạo danh sách HTML",
+      "points": 3.0,
+      "source_text": "Hướng dẫn chấm: Tạo đúng danh sách - Đúng kĩ thuật 3 điểm.",
+      "assessment_dimensions": [
+        "Dùng phần tử danh sách HTML có ngữ nghĩa ul hoặc ol theo chính sách đã được duyệt.",
+        "Các mục được đặt trong li và thuộc danh sách tương ứng.",
+        "Cấu trúc DOM hợp lý; không thay bằng các ký tự bullet gõ thủ công.",
+        "Không chấm CSS trang trí thay cho kỹ thuật tạo danh sách HTML."
+      ],
+      "evidence_requirements": ["Đường dẫn file", "Thẻ ul/ol/li và quan hệ cha-con", "Kết quả phân tích tĩnh"],
+      "source_status": "DIRECT_CRITERION_WITH_OPERATIONAL_DIMENSIONS"
+    },
+    {
+      "id": "Q2_LIST_CONTENT",
+      "question": "Câu 2 - Nội dung danh sách",
+      "points": 1.0,
+      "source_text": "Danh sách công việc cần làm trong buổi học Tin học gồm: Mở máy tính; Đăng nhập tài khoản; Mở phần mềm soạn thảo. Hướng dẫn chấm: Đủ nội dung 1 điểm.",
+      "expected_items": ["Mở máy tính", "Đăng nhập tài khoản", "Mở phần mềm soạn thảo"],
+      "evidence_requirements": ["Nội dung văn bản từng mục li", "Đối chiếu từng mục với danh sách yêu cầu"],
+      "source_status": "DIRECT_CRITERION"
+    },
+    {
+      "id": "Q3_TABLE_STRUCTURE",
+      "question": "Câu 3 - Cấu trúc bảng HTML",
+      "points": 1.0,
+      "source_text": "Hướng dẫn chấm: Tạo đúng bảng - Đúng cấu trúc bảng 1 điểm.",
+      "assessment_dimensions": [
+        "Có phần tử table.",
+        "Bảng có ba cột tương ứng Buổi học, Nội dung, Thời lượng.",
+        "Cấu trúc hàng tiêu đề và hàng dữ liệu hợp lý; số ô được xét sau khi tính rowspan/colspan."
+      ],
+      "evidence_requirements": ["Cây DOM của table/tr/th/td", "Số hàng và số ô mỗi hàng", "Nội dung header"],
+      "source_status": "DIRECT_CRITERION_WITH_OPERATIONAL_DIMENSIONS"
+    },
+    {
+      "id": "Q3_TABLE_CONTENT",
+      "question": "Câu 3 - Nội dung bảng",
+      "points": 1.0,
+      "source_text": "Bảng hoạt động buổi học: Buổi 1 - Khởi động máy - 15 phút; Buổi 1 - Thực hành HTML - 30 phút; Buổi 2 - Ôn tập - 45 phút. Hướng dẫn chấm: Đủ nội dung 1 điểm.",
+      "expected_rows": [
+        ["Buổi 1", "Khởi động máy", "15 phút"],
+        ["Buổi 1", "Thực hành HTML", "30 phút"],
+        ["Buổi 2", "Ôn tập", "45 phút"]
+      ],
+      "evidence_requirements": ["Văn bản từng ô của bảng", "Đối chiếu ba dòng nội dung"],
+      "source_status": "DIRECT_CRITERION"
+    },
+    {
+      "id": "Q3_TABLE_MERGE",
+      "question": "Câu 3 - Kỹ thuật gộp ô",
+      "points": 2.0,
+      "source_text": "Đề: Buổi 1 phải dùng rowspan. Hướng dẫn chấm: Sử dụng Rowspan, Colspan đúng - 2 điểm.",
+      "assessment_dimensions": [
+        "Theo đề thi, ô Buổi 1 phải gộp hàng bằng rowspan phù hợp với hai dòng nội dung.",
+        "Colspan chỉ được đánh giá khi giáo viên xác nhận có yêu cầu cụ thể và nêu vị trí gộp cột; không tự suy luận từ câu chữ hướng dẫn chấm."
+      ],
+      "evidence_requirements": ["Thẻ td/th có thuộc tính rowspan/colspan", "Giá trị thuộc tính", "Vị trí ô trong bảng"],
+      "source_status": "SOURCE_CONFLICT_REQUIRES_TEACHER_DECISION"
+    }
+  ],
+  "scoring_rules": {
+    "criterion_score_range": "0_to_max_points",
+    "decimal_places": 2,
+    "require_evidence_for_every_criterion": true,
+    "require_rationale_for_every_criterion": true,
+    "visual_claim_requires_preview": true,
+    "no_double_penalty_for_same_defect": true,
+    "do_not_invent_subcriterion_weights": true,
+    "provisional_score_until_teacher_approval": true
+  }
+}

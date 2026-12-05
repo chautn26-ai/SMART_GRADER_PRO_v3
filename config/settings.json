@@ -1,0 +1,19 @@
+{
+  "workspace_root": "",
+  "active_batch_id": null,
+  "rubric_file": "config/rubric_k12_l3_draft.json",
+  "exam_file": "01_HUONG_DAN_CHAM/K12_L3_TH_De_1.docx",
+  "marking_guide_file": "01_HUONG_DAN_CHAM/Huong_dan_cham_K12_L3.docx",
+  "submissions_dir": "02_BAI_LAM_HOC_SINH",
+  "roster_file": "03_DANH_SACH_LOP/DANH_SACH_HOC_SINH.csv",
+  "output_dir": "04_KET_QUA",
+  "logs_dir": "05_LOGS",
+  "max_source_file_bytes": 1000000,
+  "max_files_per_submission": 100,
+  "max_submissions_per_batch": 500,
+  "allow_browser_preview": true,
+  "browser_javascript_enabled": false,
+  "allow_external_network": false,
+  "preview_viewport_width": 1365,
+  "preview_viewport_height": 900
+}

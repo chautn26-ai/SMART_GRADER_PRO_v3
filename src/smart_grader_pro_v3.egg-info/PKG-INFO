@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: smart-grader-pro-v3
+Version: 3.0.0
+Summary: Local AI grading agent for high-school practical assessments via Claude Desktop and MCP
+Requires-Python: >=3.11
+Requires-Dist: mcp[cli]<2,>=1.28
+Requires-Dist: python-docx>=1.1.2
